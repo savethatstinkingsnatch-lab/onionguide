@@ -999,7 +999,7 @@ export const CHAPTERS: Chapter[] = [
     blocks: [
       {
         kind: "p",
-        text: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office for advice in your area. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, pet poisoning, or crop loss. Part of The Education Revolution pocket guide series.",
+        text: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office for advice in your area. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, pet poisoning, or crop loss. Part of the Blue and the Awesome Dudes Mini Field Guides series.",
       },
     ],
   },

@@ -298,7 +298,7 @@ function PreviewHostBridge() {
 	return null;
 }
 var styles_default = "/assets/styles-_oGe7NUv.css";
-var APP_NAME = "Volume 8: Onions (The Education Revolution)";
+var APP_NAME = "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides)";
 var Route$1 = createRootRoute({
 	head: () => ({
 		meta: [
@@ -310,7 +310,7 @@ var Route$1 = createRootRoute({
 			{ title: APP_NAME },
 			{
 				name: "description",
-				content: "Volume 8: Onions (The Education Revolution), a free pocket guide by Blue and the Awesome Dudes. Day length, USDA zones, companion plants, and how to grow onions and save their seed."
+				content: "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides), a free pocket guide by Blue and the Awesome Dudes. Day length, USDA zones, companion plants, and how to grow onions and save their seed."
 			},
 			{
 				name: "theme-color",

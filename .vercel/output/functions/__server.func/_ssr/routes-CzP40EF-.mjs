@@ -949,7 +949,7 @@ var CHAPTERS = [
 		deck: "A pocket guide for learning.",
 		blocks: [{
 			kind: "p",
-			text: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office for advice in your area. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, pet poisoning, or crop loss. Part of The Education Revolution pocket guide series."
+			text: "This pocket guide is for learning. Gardens, weather, and people differ. Check with your local county extension office for advice in your area. Never eat a wild plant you cannot identify for certain. Blue and the Awesome Dudes are not responsible for injury, illness, pet poisoning, or crop loss. Part of the Blue and the Awesome Dudes Mini Field Guides series."
 		}]
 	}
 ];
@@ -1066,7 +1066,7 @@ function FieldBook() {
 								className: "min-w-0 flex-1",
 								children: [/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 									className: "truncate font-display text-lg leading-tight",
-									children: chapter.id === "front" ? "Volume 8: Onions (The Education Revolution)" : chapter.title
+									children: chapter.id === "front" ? "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides)" : chapter.title
 								}), /* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 									className: "truncate text-sm text-muted",
 									children: chapter.num ? `Chapter ${chapter.num}` : "Field guide"
@@ -1105,7 +1105,7 @@ function FieldBook() {
 								children: CHAPTERS.map((item) => /* @__PURE__ */ (0, import_jsx_runtime.jsx)(ChapterLink, {
 									id: item.id,
 									num: item.num,
-									title: item.id === "front" ? "Volume 8: Onions (The Education Revolution)" : item.title,
+									title: item.id === "front" ? "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides)" : item.title,
 									active: item.id === chapter.id,
 									marked: marks.includes(item.id),
 									onOpen: openChapter,
@@ -1168,7 +1168,7 @@ function BookSpine({ chapterId, marks, zone, day, onOpen }) {
 					type: "button",
 					onClick: () => onOpen("front"),
 					className: `${press} mt-2 text-left font-display text-3xl leading-none`,
-					children: "Volume 8: Onions (The Education Revolution)"
+					children: "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides)"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "mt-3 text-sm leading-snug text-paper/75",
@@ -1246,11 +1246,11 @@ function FrontMatter({ marks, onOpen }) {
 			}), /* @__PURE__ */ (0, import_jsx_runtime.jsxs)("div", { children: [
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "text-sm text-amber",
-					children: "The Education Revolution Pocket Guide, Volume 8"
+					children: "Blue and the Awesome Dudes Mini Field Guides, Volume 8"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("h1", {
 					className: "mt-2 font-display text-5xl text-ink sm:text-6xl",
-					children: "Volume 8: Onions (The Education Revolution)"
+					children: "Volume 8: Onions (Blue and the Awesome Dudes Mini Field Guides)"
 				}),
 				/* @__PURE__ */ (0, import_jsx_runtime.jsx)("p", {
 					className: "mt-3 font-display text-xl italic text-amber",
